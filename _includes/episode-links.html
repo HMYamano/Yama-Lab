@@ -1,0 +1,33 @@
+{%- comment -%}
+  エピソードの再生リンク／埋め込みを表示する共通パーツ。
+  記事(post)の front matter で以下を指定できます（すべて任意）:
+    spotify_episode: Spotify エピソードのID（例: 4rOoJ6Egrf8K2IrywzwOMk）
+    youtube: そのエピソードの YouTube 動画URL
+  spotify_episode を指定すると Spotify のプレーヤーを埋め込みます。
+  未指定の場合は番組ページへのボタンを表示します。
+{%- endcomment -%}
+<div class="listen-box">
+  <p class="listen-label">🎧 このエピソードを聴く</p>
+
+  {%- if page.spotify_episode -%}
+  <iframe class="spotify-embed" style="border-radius:12px"
+          src="https://open.spotify.com/embed/episode/{{ page.spotify_episode }}?theme=0"
+          width="100%" height="152" frameborder="0" allowfullscreen=""
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+          loading="lazy"></iframe>
+  {%- endif -%}
+
+  <div class="listen-actions">
+    {%- if page.spotify_episode -%}
+      <a class="btn btn-spotify" href="https://open.spotify.com/episode/{{ page.spotify_episode }}" target="_blank" rel="noopener">Spotify で開く</a>
+    {%- else -%}
+      <a class="btn btn-spotify" href="{{ site.spotify_url }}" target="_blank" rel="noopener">Spotify で聴く</a>
+    {%- endif -%}
+
+    {%- if page.youtube -%}
+      <a class="btn btn-youtube" href="{{ page.youtube }}" target="_blank" rel="noopener">YouTube で観る</a>
+    {%- else -%}
+      <a class="btn btn-youtube" href="{{ site.youtube_url }}" target="_blank" rel="noopener">YouTube チャンネル</a>
+    {%- endif -%}
+  </div>
+</div>

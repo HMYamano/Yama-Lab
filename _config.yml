@@ -1,0 +1,52 @@
+# ── サイトの基本情報 ────────────────────────────────────────────
+title: 山さんのラボ計画
+tagline: 博士課程の研究者「山さん」が語る、研究の裏側と博士生活
+description: >-
+  生物学の博士課程で研究する「山さん」が、研究の話題や博士学生のリアルな日常、
+  そして「日本に大きな研究所をつくる」という夢について語るポッドキャスト／YouTube番組です。
+author: 山さん
+lang: ja
+
+# ── 公開URL（GitHub Pages） ─────────────────────────────────────
+# リポジトリ名でのプロジェクトサイトなので baseurl を設定
+url: "https://hmyamano.github.io"
+baseurl: "/Yama-Lab"
+
+# ── 配信プラットフォーム ────────────────────────────────────────
+spotify_show_id: "033HI81tcMepYOwrtVL7af"
+spotify_url: "https://open.spotify.com/show/033HI81tcMepYOwrtVL7af"
+youtube_url: "https://www.youtube.com/@yamalab_radio"
+
+# ── ビルド設定 ──────────────────────────────────────────────────
+markdown: kramdown
+highlighter: rouge
+permalink: /articles/:year/:month/:day/:title/
+timezone: Asia/Tokyo
+
+# 記事一覧で使う抜粋の区切り
+excerpt_separator: <!--more-->
+
+# GitHub Pages が標準で許可しているプラグインのみ使用
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+feed:
+  path: feed.xml
+
+# ビルド対象から除外
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .jekyll-cache
+
+# デフォルトのレイアウト
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
