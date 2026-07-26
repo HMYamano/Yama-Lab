@@ -1,37 +1,10 @@
 ---
-layout: post
+layout: redirect
 title: "#004 「AI for Science」SPReAD1000 を読み解く"
-subtitle: "AIで科学を加速する研究支援プログラム ― その狙いと課題"
-episode: 4
 date: 2026-06-15 09:00:00 +0900
-tags: [AI for Science, 研究費, 科学政策]
-# spotify_episode: xxxxxxxxxxxxxxxxxxxxxx
-# youtube: https://www.youtube.com/watch?v=xxxxxxxx
+redirect_to: https://www.tankobucreate.com/radio/ep004-ai-for-science-spread1000/
+moved_title: "#004 「AI for Science」SPReAD1000 を読み解く"
 ---
 
-AIを使って科学研究を加速させようという研究支援プログラム「SPReAD1000」を取り上げます。
-その狙いや期待される成果と同時に、山さんが感じた課題についても率直に語ります。
-
-<!--more-->
-
-## SPReAD1000 とは（ざっくり）
-
-- AI を科学研究（AI for Science）に活用することを後押しする研究支援の枠組み。
-- 多くの研究者に研究のチャンスを届けることを目指した大規模なプログラム。
-
-## 良い点 ― 期待できるところ
-
-- **裾野を広げる** ― これまで大きな計算資源やAIに手が届きにくかった研究者にもチャンスが生まれる。
-- **分野横断の加速** ― AIという共通の道具を通じて、異なる分野の研究が一気に進む可能性。
-
-## 気になる点 ― 課題として感じたこと
-
-- **応募・採択のバランス** ― 応募状況や採択の規模が、制度の狙いとかみ合っているか。
-- **審査のあり方** ― どう評価し、どう選ぶのか。審査の方法が成果を左右する。
-
-## まとめ
-
-「AIで科学を加速する」という大きな流れを、研究者目線でフラットに評価する回。
-研究費や科学政策に関心がある方にもおすすめです。
-
-🎧 [Spotify]({{ site.spotify_url }}) / ▶️ [YouTube]({{ site.youtube_url }})
+この回は「山さんのラボ計画」の移転にともない、tankobucreate.com へ移動しました。
+新しいURLは [https://www.tankobucreate.com/radio/ep004-ai-for-science-spread1000/](https://www.tankobucreate.com/radio/ep004-ai-for-science-spread1000/) です。

@@ -38,6 +38,7 @@ feed:
 # ビルド対象から除外
 exclude:
   - README.md
+  - _archive          # 差し替え前の原本（ビルド対象外）
   - Gemfile
   - Gemfile.lock
   - vendor

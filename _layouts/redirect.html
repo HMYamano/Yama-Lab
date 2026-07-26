@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- 検索エンジンへ正規URLを伝える（評価を移行先へ引き継ぐ） -->
+<link rel="canonical" href="{{ page.redirect_to }}">
+
+<!-- 5秒後に自動遷移。0秒にしないのは、利用者に移転を認識してもらうため -->
+<meta http-equiv="refresh" content="5;url={{ page.redirect_to }}">
+
+<!-- noindex は入れない。canonical で評価を移行先へ引き継ぐため、
+     旧URLは索引から消さずにクロールさせる（移転時の定石） -->
+
+<title>移転しました — {{ site.title }}</title>
+
+<style>
+  body {
+    margin: 0;
+    padding: 3rem 1.5rem;
+    font-family: system-ui, -apple-system, "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    line-height: 1.8;
+    color: #23262b;
+    background: #fff;
+  }
+  main { max-width: 34rem; margin-inline: auto; }
+  h1 { font-size: 1.4rem; margin-block: 0 1rem; }
+  h2 { font-size: 1rem; font-weight: 600; margin-block: 2rem .5rem; color: #6b7280; }
+  a { color: #17335e; }
+  .lead { margin-block: 0 1.5rem; }
+  .go {
+    display: inline-block;
+    padding: .75rem 1.5rem;
+    border: 1px solid #17335e;
+    border-radius: .25rem;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .note { font-size: .875rem; color: #6b7280; }
+  ul { padding-left: 1.25rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>「{{ site.title }}」は移転しました</h1>
+
+  <p class="lead">このページは <strong>tankobucreate.com</strong> に統合されました。<br>
+  5秒後に自動で移動します。</p>
+
+  <p><a class="go" href="{{ page.redirect_to }}">{% if page.moved_title %}「{{ page.moved_title }}」を開く{% else %}移動先を開く{% endif %}</a></p>
+
+  <p class="note">移動先：<a href="{{ page.redirect_to }}">{{ page.redirect_to }}</a></p>
+
+  <h2>配信はこちらでも続いています</h2>
+  <ul>
+    <li><a href="{{ site.spotify_url }}">Spotify</a></li>
+    <li><a href="{{ site.youtube_url }}">YouTube</a></li>
+  </ul>
+</main>
+</body>
+</html>

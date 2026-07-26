@@ -1,37 +1,10 @@
 ---
-layout: post
+layout: redirect
 title: "#001 はじめまして、山さんです"
-subtitle: "「山さんのラボ計画」スタート ― 自己紹介と、この番組でやりたいこと"
-episode: 1
 date: 2026-04-20 09:00:00 +0900
-tags: [自己紹介, 博士課程, ラボ計画]
-# このエピソードの Spotify ID / YouTube URL が分かったら以下を追記してください
-# spotify_episode: xxxxxxxxxxxxxxxxxxxxxx
-# youtube: https://www.youtube.com/watch?v=xxxxxxxx
+redirect_to: https://www.tankobucreate.com/radio/ep001-hajimemashite/
+moved_title: "#001 はじめまして、山さんです"
 ---
 
-記念すべき第1回。生物学の博士課程で研究する「山さん」が自己紹介をしながら、
-この番組「山さんのラボ計画」で何を話していきたいのかを語ります。
-
-<!--more-->
-
-## このエピソードの内容
-
-- **山さんって何者？** 生物学の博士課程で研究に取り組む大学院生としての自己紹介。
-- **番組を始めたきっかけ** ― 研究の面白さや、大学院生活のリアルを、専門の外にいる人にも届けたいという思い。
-- **これから話していきたいテーマ** ― 研究の話、論文・学会・研究費といったアカデミアの裏側、そして日々感じていること。
-
-## 「ラボ計画」というタイトルに込めた思い
-
-山さんの長期的な夢は、**いつか日本に大きな研究所をつくること**。
-その大きな目標に向けた一歩一歩を、この番組で記録していきます。
-タイトルの「ラボ計画」は、そんな未来への設計図のようなものです。
-
-## こんな方におすすめ
-
-- 研究者やアカデミアの世界に興味がある方
-- これから大学院・博士課程を目指している方
-- 研究に打ち込む「中の人」の考えを覗いてみたい方
-
-まずはこのエピソードから、山さんの世界にお付き合いください。
-🎧 [Spotify]({{ site.spotify_url }}) / ▶️ [YouTube]({{ site.youtube_url }})
+この回は「山さんのラボ計画」の移転にともない、tankobucreate.com へ移動しました。
+新しいURLは [https://www.tankobucreate.com/radio/ep001-hajimemashite/](https://www.tankobucreate.com/radio/ep001-hajimemashite/) です。
